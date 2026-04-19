@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Gemini API</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h2>Examen U2</h2>
+    <ul>
+        <li><a href="examen-unidad-2.html">Inicio</a></li>
+        <li><a href="tiktok.html">TikTok Feed</a></li>
+        <li><a href="chatgpt.html">ChatGPT API</a></li>
+        <li><a href="gemini.html">Gemini AI</a></li>
+    </ul>
+</nav>
+
+<div class="contenedor">
+    <h2>Consulta a Google Gemini</h2>
+    <input type="text" id="preguntaGemini" placeholder="Escribe aquí...">
+    <button onclick="llamarGemini()">Preguntar a Gemini</button>
+    
+    <div id="respuestaGemini" style="margin-top:20px; color: green;"></div>
+</div>
+
+<script>
+async function llamarGemini() {
+    const texto = document.getElementById('preguntaGemini').value;
+    const resDiv = document.getElementById('respuestaGemini');
+    
+    if (!texto) {
+        resDiv.innerHTML = "Por favor, escribe una pregunta.";
+        return;
+    }
+
+    resDiv.innerHTML = "Gemini pensando...";
+
+    const API_KEY = "AIzaSyAp8lhlLxcaOyeBbCO0W4RZGOkx6Qs7VNQ"; // Asegúrate de que sea la correcta
+    const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=${API_KEY}`;
+
+    try {
+        const response = await fetch(url, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+                contents: [{ parts: [{ text: texto }] }]
+            })
+        });
+
+        const data = await response.json();
+        
+        // Verificamos si la respuesta tiene la estructura esperada
+        if (data.candidates && data.candidates[0].content) {
+            resDiv.innerHTML = "<strong>Gemini dice:</strong> " + data.candidates[0].content.parts[0].text;
+        } else {
+            console.error("Error en formato de respuesta:", data);
+            resDiv.innerHTML = "Error: La IA no pudo responder correctamente.";
+        }
+    } catch (e) {
+        console.error("Error de conexión:", e);
+        resDiv.innerHTML = "Error al conectar con Gemini.";
+    }
+}
+</script>
+
+</body>
+</html>

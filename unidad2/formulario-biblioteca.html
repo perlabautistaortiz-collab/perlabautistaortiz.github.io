@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>8. Registro de Biblioteca</title>
+</head>
+<body bgcolor="#B0E0E6"> <center>
+        <h1 style="color: red; font-family: 'Courier New', Courier, monospace;">Registra los datos del libro</h1>
+
+        <form action="#" method="post">
+            <table border="3" bordercolor="blue" cellpadding="10" cellspacing="0" bgcolor="#B0E0E6">
+                <tr>
+                    <td bordercolor="blue"><b>Nombre:</b></td>
+                    <td bordercolor="blue"><input type="text" name="nombre" required size="30"></td>
+                </tr>
+
+                <tr>
+                    <td bordercolor="blue"><b>Autor o autores:</b></td>
+                    <td bordercolor="blue"><input type="text" name="autor" required size="30"></td>
+                </tr>
+
+                <tr>
+                    <td bordercolor="blue"><b>Editorial:</b></td>
+                    <td bordercolor="blue"><input type="text" name="editorial" size="30"></td>
+                </tr>
+
+                <tr>
+                    <td bordercolor="blue"><b>Año:</b></td>
+                    <td bordercolor="blue">
+                        <input type="number" name="anio" min="2021" max="2026" value="2021">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td bordercolor="blue"><b>País:</b></td>
+                    <td bordercolor="blue">
+                        <select name="pais" required>
+                            <option value="">Seleccione un país</option>
+                            <option value="Mexico">México</option>
+                            <option value="Espania">España</option>
+                            <option value="Cuba">Cuba</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td bordercolor="blue"><b>Páginas:</b></td>
+                    <td bordercolor="blue"><input type="number" name="paginas"></td>
+                </tr>
+
+                <tr>
+                    <td bordercolor="blue"><b>Precio (MXN):</b></td>
+                    <td bordercolor="blue">
+                        <input type="number" name="precio" min="100" placeholder="Min. $100">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td bordercolor="blue"><b>Edición:</b></td>
+                    <td bordercolor="blue"><input type="text" name="edicion"></td>
+                </tr>
+
+                <tr>
+                    <td bordercolor="blue"><b>ISBN:</b></td>
+                    <td bordercolor="blue">
+                        <input type="text" name="isbm" 
+                               pattern="\d{13}" 
+                               title="El ISBN debe contener exactamente 13 dígitos numéricos" 
+                               placeholder="Ej: 9781234567890">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td align="center" bordercolor="blue">
+                        <input type="submit" value="Guardar">
+                    </td>
+                    <td align="center" bordercolor="blue">
+                        <input type="reset" value="Borrar">
+                    </td>
+                </tr>
+            </table>
+        </form>
+
+        <br>
+        <a href="index.html" style="color: purple;">Regresar</a>
+    </center>
+
+</body>
+</html>

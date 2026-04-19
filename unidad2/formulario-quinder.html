@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>7. Registro Quinder</title>
+</head>
+<body>
+    <center>
+
+    <h2>Formulario de Registro de Infante</h2>
+
+    <form action="#" method="post">
+        
+        <p>
+            <label for="nombre">Nombre del Infante:</label><br>
+            <input type="text" id="nombre" name="nombre" required>
+        </p>
+
+        <p>
+            <label for="edad">Edad:</label><br>
+            <input type="number" id="edad" name="edad" min="0" max="6">
+        </p>
+
+        <p>
+            <label for="nacimiento">Fecha de Nacimiento:</label><br>
+            <input type="date" id="nacimiento" name="nacimiento">
+        </p>
+
+        <p>
+            <label for="padre">Nombre del Padre:</label><br>
+            <input type="text" id="padre" name="padre">
+        </p>
+
+        <p>
+            <label for="madre">Nombre de la Madre:</label><br>
+            <input type="text" id="madre" name="madre">
+        </p>
+
+        <p>
+            <label for="domicilio">Domicilio:</label><br>
+            <input type="text" id="domicilio" name="domicilio">
+        </p>
+
+        <p>
+            <label for="telefono">Teléfono:</label><br>
+            <input type="tel" id="telefono" name="telefono">
+        </p>
+
+        <p>
+            <label for="celular">Celular:</label><br>
+            <input type="tel" id="celular" name="celular">
+        </p>
+
+        <p>
+            <label for="email">Correo Electrónico:</label><br>
+            <input type="email" id="email" name="email">
+        </p>
+
+        <p>
+            <label for="municipio">Municipio (Nayarit):</label><br>
+            <select id="municipio" name="municipio">
+                <option value="">Seleccione un municipio</option>
+                <option value="acaponeta">Acaponeta</option>
+                <option value="ahuacatlan">Ahuacatlán</option>
+                <option value="amatlan">Amatlán de Cañas</option>
+                <option value="bahia">Bahía de Banderas</option>
+                <option value="compostela">Compostela</option>
+                <option value="huajicori">Huajicori</option>
+                <option value="ixtlan">Ixtlán del Río</option>
+                <option value="jala">Jala</option>
+                <option value="nayar">El Nayar</option>
+                <option value="rosamorada">Rosamorada</option>
+                <option value="ruiz">Ruiz</option>
+                <option value="san_blas">San Blas</option>
+                <option value="san_pedro">San Pedro Lagunillas</option>
+                <option value="santa_maria">Santa María del Oro</option>
+                <option value="santiago">Santiago Ixcuintla</option>
+                <option value="tecuala">Tecuala</option>
+                <option value="tepic">Tepic</option>
+                <option value="tuxpan">Tuxpan</option>
+                <option value="la_yesca">La Yesca</option>
+                <option value="puerto_vallarta" disabled>Puerto Vallarta (No es Nayarit)</option>
+            </select>
+        </p>
+
+        <p>
+            <button type="submit">Registrar Infante</button>
+        </p>
+
+    </form>
+    </center>
+
+</body>
+</html>

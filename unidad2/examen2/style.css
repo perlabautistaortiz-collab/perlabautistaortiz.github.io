@@ -1,0 +1,79 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    /* Esto ayuda a centrar textos por defecto */
+    text-align: center; 
+}
+
+/* Encabezado oscuro centrado */
+nav {
+    background-color: #333;
+    color: white;
+    padding: 20px 0;
+    margin-bottom: 30px;
+}
+
+nav h2 {
+    margin: 0 0 10px 0;
+}
+
+/* Quitar los puntitos de la lista y centrar links */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    display: inline-block; /* Pone los links uno al lado del otro */
+    margin: 5px 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Contenedor principal centrado */
+.contenedor {
+    max-width: 800px; /* Ancho máximo para que no se estire demasiado */
+    margin: 0 auto;   /* El truco mágico para centrar bloques */
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Estilo para el área de texto y botón */
+textarea, input {
+    width: 90%;
+    height: 120px;
+    padding: 15px;
+    margin: 15px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    display: block;
+    margin-left: auto; /* Centra el elemento bloque */
+    margin-right: auto;
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
